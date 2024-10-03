@@ -1,4 +1,4 @@
-### Team 
+## Team 
 I want to respect everyone’s time and interests to the best of my ability. After all, I am relying on free labor to help me see this vision through.
 
 That’s why I designed this game to be something that I could make by myself in a semester at the very worst, but something that we could beautifully finish together at best. 
@@ -13,5 +13,5 @@ That’s why I designed this game to be something that I could make by myself in
 |Writers|High|Character dialogue is extremely important for a funny game. Higher quality dialogue would push that humor further. |
 |Level Designers|Lowest|Level designers could help push the game's atmosphere, but, speaking from a point of inexperience,I think proper technical art is enough.|
 
-### Finances 
+## Finances 
 I anticipate needing to pay for a  $100 Steam fee and occasional 3D-assets out of pocket; everything else should be able to be delivered in-house.

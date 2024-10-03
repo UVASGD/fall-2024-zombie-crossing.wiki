@@ -1,5 +1,4 @@
 
-## Introduction
 Welcome to the fall-2024-zombie-crossing wiki! This will outline the design of the project. 
 
 ## On Writing Design Documents

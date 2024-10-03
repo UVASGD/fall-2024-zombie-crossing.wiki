@@ -1,6 +1,3 @@
-
-Welcome to the fall-2024-zombie-crossing wiki! This will outline the design of the project. 
-
 ## On Writing Design Documents
 > Document your game design so that you and any other stakeholders in the game (the team,
 management, etc.) know in as much detail as they need what the game is, what is needed to

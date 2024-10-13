@@ -1,0 +1,1 @@
+The Zombie Crossing Wiki was written by Matthew Brown. Zombie Crossing was directed by Matthew Brown (@mushakushi) and Aidan Mayhue (@AidanMayhue). 
